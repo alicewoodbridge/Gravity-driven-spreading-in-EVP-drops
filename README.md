@@ -8,7 +8,7 @@ $$
 $$
 
 $$
-Re \left(\frac{\partial \boldsymbol{u}}{\partial t} +\boldsymbol{u} \cdot \nabla \boldsymbol{u} \right) = -\nabla p +\nabla \cdot \boldsymbol{\tau}+\beta \nabla^2 \boldsymbol{u} - \left(1+A \sin(2\pi St t)\right) \boldsymbol{\hat{e}}_z+\frac{1}{Ca} \kappa \delta_S \boldsymbol{n}
+Re \frac{\partial \boldsymbol{u}}{\partial t} + \boldsymbol{u} \boldsymbol{\cdot} \nabla \boldsymbol{u} = -\nabla p + \nabla \boldsymbol{\cdot} \boldsymbol{\tau} + \frac{\beta}{\Rey}{\nabla}^2\boldsymbol{u} -\Gamma(t)\,\hat{\boldsymbol{e}}_z + \frac{1}{\Bo} \kappa \delta_s \boldsymbol{n}
 $$
 
 $$
